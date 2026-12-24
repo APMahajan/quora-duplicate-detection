@@ -140,6 +140,16 @@ The model is evaluated using:
 - Deploy the application using Streamlit Community Cloud.
 - Improve performance using larger datasets.
 
+
+## 🌐 Live Demo
+
+**Try the application here:**
+
+[🚀 Quora Duplicate Question Detection – Live App](https://quora-duplicate-detection-app4z5gnjbntvwic5hwwowf.streamlit.app/)
+
+The application allows users to enter two questions and check whether they are likely to be duplicates using a trained Machine Learning model.
+
+
 ## 👨‍💻 Author
 
 **Atul Mahajan**
